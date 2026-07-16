@@ -1,0 +1,46 @@
+# --- Datasets (never committed; see datasets/README.md) ---
+datasets/MOT17/*
+datasets/MOT20/*
+datasets/custom_videos/*
+!datasets/MOT17/.gitkeep
+!datasets/MOT20/.gitkeep
+!datasets/custom_videos/.gitkeep
+!datasets/README.md
+
+# --- Model weights (large binaries, downloaded not committed) ---
+ai_engine/detection/weights/*.pt
+ai_engine/detection/weights/*.onnx
+
+# --- Generated output videos/reports ---
+outputs/*
+!outputs/.gitkeep
+
+# --- Environment / secrets ---
+.env
+*.env.local
+
+# --- Database ---
+backend/database/*.db
+*.sqlite3
+
+# --- Logs ---
+logs/*.log
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# --- OS / IDE ---
+.DS_Store
+.idea/
+.vscode/
+# Root model weights
+yolo11n.pt
+*.pt

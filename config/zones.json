@@ -1,0 +1,25 @@
+{
+  "_comment": "Example zone/line configuration for the analytics layer (see analytics/config_loader.py). Coordinates are in source-frame pixels. Edit freely, or point ANALYTICS_ZONES_CONFIG_PATH at your own file. Analytics only runs when ANALYTICS_ENABLED=true.",
+  "zones": [
+    {
+      "id": "entrance",
+      "name": "Entrance",
+      "polygon": [[0, 0], [200, 0], [200, 480], [0, 480]]
+    },
+    {
+      "id": "checkout",
+      "name": "Checkout Area",
+      "polygon": [[440, 0], [640, 0], [640, 480], [440, 480]]
+    }
+  ],
+  "lines": [
+    {
+      "id": "main_gate",
+      "name": "Main Gate",
+      "start": [320, 0],
+      "end": [320, 480],
+      "positive_direction_name": "in",
+      "negative_direction_name": "out"
+    }
+  ]
+}
